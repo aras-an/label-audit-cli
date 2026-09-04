@@ -1,0 +1,9 @@
+[project]
+name = "label-audit-cli"
+version = "0.1.0"
+description = "Audit JSONL classification labels for rare classes and conflicting duplicates."
+authors = [{ name = "Hana Ng" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+labelaudit = "labelaudit:main"
